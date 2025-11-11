@@ -34,4 +34,4 @@ The notebook constructs the following sample DataFrame:
 
 ## License
 
-You are free to use, share, and modify this notebook.
+NA
